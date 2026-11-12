@@ -28,6 +28,7 @@
 <tr><th>Veri</th><th>Amaç</th><th>Hukuki sebep (KVKK m.5)</th><th>Nerede</th></tr>
 <tr><td>Çözdüğün testler, yanlışların, ilerlemen, sınav tarihi, günlük hedef, tema ve yazı boyutu, Premium durumu</td><td>Uygulamanın çalışması ve sana özel çalışma planı</td><td>Bu veriler bize ulaşmaz; yalnızca cihazında işlenir</td><td>Yalnızca telefonun</td></tr>
 <tr><td>Anonim kimlik (rastgele), rastgele takma ad, Toplu Sınav başlangıç zamanı, puan, her dersteki doğru ve yanlış sayısı, süre, Derece numaran (rozet)</td><td>Toplu Sınav sıralamasını hesaplayıp göstermek</td><td>Sözleşmenin kurulması ve ifası (m.5/2-c); yurt dışı aktarım için açık rıza (sıralamaya katılırken verdiğin onay)</td><td>Supabase sunucusu, Frankfurt (AB)</td></tr>
+<tr><td>Ücretsiz planda Toplu Sınav'a girerken: cihaz kimliğin (Android ANDROID_ID). Sunucuda yalnızca geri döndürülemez (SHA-256) özeti ve sınavın tarihi saklanır</td><td>Ücretsiz planda cihaz başına ömür boyu 3 giriş sınırını uygulamak; kötüye kullanımı önlemek</td><td>Meşru menfaat (m.5/2-f)</td><td>Supabase (Frankfurt)</td></tr>
 <tr><td>Premium satın aldıysan: Google Play satın alma kodun ve cihaz kimliğin (Android ANDROID_ID). Sunucuda yalnızca ikisinin geri döndürülemez (SHA-256) özeti ve Google'ın verdiği sipariş numarası saklanır</td><td>Satın almayı Google Play'e doğrulatmak, Premium'u satın alınan cihaza bağlamak, sıralamadaki Premium yetkisini vermek; kötüye kullanımı ve paylaşımı önlemek</td><td>Sözleşmenin ifası (m.5/2-c); dolandırıcılığın önlenmesi için meşru menfaat (m.5/2-f)</td><td>Supabase (Frankfurt); doğrulama için Google Play</td></tr>
 <tr><td>Davet kodu özelliğini kullanırsan: anonim kimliğin, davet kodun ve (kodu girenle kod sahibi arasındaki) eşleşme</td><td>Kodu giren arkadaşın sayesinde indirim hakkını açmak</td><td>Sözleşmenin ifası (m.5/2-c); anonim kimlik için kısa onayın</td><td>Supabase (Frankfurt)</td></tr>
 <tr><td>Bağlantı kayıtlarındaki IP adresi ve teknik oturum bilgisi</td><td>Hizmetin güvenliği, kötüye kullanımın önlenmesi</td><td>Meşru menfaat (m.5/2-f)</td><td>Supabase, kısa süre</td></tr>
@@ -37,7 +38,7 @@
 <p>Hangi soruya hangi cevabı verdiğin saklanmaz; cevapların yalnızca puanı hesaplamak için sunucuya gönderilir. Adını, e-postanı, telefonunu, konumunu, rehberini, fotoğraflarını ya da mikrofonunu hiçbir şekilde istemeyiz.</p>
 
 <h2>4. Toplu Sınav sıralaması</h2>
-<p>Katılım isteğe bağlıdır. Katılmadıkça sunucuya hiçbir istek gitmez. Katıldığında sunucu sana rastgele bir takma ad (örneğin HızlıKartal123) verir; serbest metin girilmez. Takma adın, puanın, süren ve Derece rozetin (Premium üyeysen altın çerçeveli) sıralamayı gören diğer kullanıcılara gösterilir; Premium kullanıcılar ayrıca ders ders doğru-yanlış sayılarını görür. Puanı sunucu hesaplar.</p>
+<p>Katılım isteğe bağlıdır. Katılmadıkça sunucuya hiçbir istek gitmez. Katıldığında sunucu sana rastgele bir takma ad (örneğin HızlıKartal123) verir; serbest metin girilmez. Takma adın, puanın, süren ve Derece rozetin (Premium üyeysen altın çerçeveli) sıralamayı gören Premium kullanıcılara gösterilir; onlar ayrıca ders ders doğru-yanlış sayılarını görür. Puanı sunucu hesaplar.</p>
 <p>Katılımcı azken sıralamada <b>sanal rakipler</b> de yer alır; bunlar gerçek kişi değildir, kişisel veri taşımaz ve Premium değildir.</p>
 
 <h2>5. Reklamlar ve satın alma</h2>
@@ -61,7 +62,7 @@
 <li>Uygulamada: <i>Toplu Sınav › Verilerimi sil ve sıralamadan ayrıl</i> ya da <i>Ayarlar › Verileri sıfırla</i> (cihazdaki verileri de siler; satın aldığın Premium kalır).</li>
 <li>Uygulamayı kaldırdıysan: <a href="veri-silme.html">Veri silme sayfası</a>.</li>
 </ul>
-<p>Premium'un satın alındığı cihazda kalabilmesi için satın alma kodunun ve cihaz kimliğinin geri döndürülemez özetleri, kullanıcı kaydından bağımsız ayrı bir kayıtta tutulur ve verilerini silsen de kalır; bu özetlerden sana ulaşılamaz. Bunların da silinmesini istersen e-posta yazman yeterlidir.</p>
+<p>Premium'un satın alındığı cihazda kalabilmesi için satın alma kodunun ve cihaz kimliğinin geri döndürülemez özetleri, kullanıcı kaydından bağımsız ayrı bir kayıtta tutulur ve verilerini silsen de kalır; bu özetlerden sana ulaşılamaz. Ücretsiz Toplu Sınav girişlerini saymak için tutulan cihaz kimliği özeti de aynı şekilde kullanıcı kaydından bağımsızdır ve verilerini silsen de kalır. Bunların da silinmesini istersen e-posta yazman yeterlidir.</p>
 
 <h2>9. Güvenlik</h2>
 <p>Uygulama ile sunucu arasındaki iletişim şifreli (TLS) yapılır. Sunucudaki tablolara uygulamadan doğrudan erişim yoktur; yalnızca sınırlı sayıda işlev çağrılabilir. Hiçbir sistem tamamen risksiz değildir.</p>
